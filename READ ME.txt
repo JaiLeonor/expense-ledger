@@ -1,0 +1,24 @@
+EXPENSE LEDGER (runs on your computer)
+
+FIRST TIME
+1. Install Python 3 from https://www.python.org/downloads/ (free).
+   On Windows, tick "Add python.exe to PATH" during install.
+2. Keep this whole folder together, anywhere you like (e.g. Documents).
+
+EVERY TIME
+- Windows: double-click "Start Ledger.bat".
+- Mac: double-click "Start Ledger.command" (first time: right-click > Open).
+A small window opens and the ledger opens in your browser.
+Keep that window open while you use the ledger. Close it when you're done.
+
+YOUR DATA
+- Everything is saved automatically to expenses.json in this folder.
+- A dated copy is kept in the "backups" folder each day you use it (last 30 kept).
+- To back up or move the ledger, copy this whole folder.
+- To restore a backup: close the ledger, copy a file from "backups" over
+  expenses.json, rename it to expenses.json, and start the ledger again.
+
+FILES
+- ledger.html     the screen you use
+- server.py       the program that saves your changes
+- expenses.json   your entries and salary settings

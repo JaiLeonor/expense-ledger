@@ -1,0 +1,13 @@
+# the ledger's own data: never in the repo
+expenses*.json
+*.json.tmp
+backups/
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+.vercel/
+
+node_modules/
+__pycache__/
