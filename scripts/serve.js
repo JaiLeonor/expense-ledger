@@ -3,7 +3,7 @@ import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { Readable } from 'node:stream';
 
-const PUBLIC = { '/google-light.png': 'image/png', '/google-dark.png': 'image/png' };
+const PUBLIC = { '/google-light.png': 'image/png', '/google-dark.png': 'image/png', '/apple-touch-icon.png': 'image/png', '/icon.svg': 'image/svg+xml' };
 
 export function serve(handle, port) {
   const server = createServer(async (req, res) => {

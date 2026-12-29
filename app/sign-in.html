@@ -5,21 +5,25 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1015" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <title>Sign in · Expense Ledger</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
 <style>
-:root { color-scheme: light dark; --bg: #f3f5f4; --ink: #17221f; --muted: #5d6b67; --accent: #1f6b5c; --crit: #b3261e; }
-@media (prefers-color-scheme: dark) { :root { --bg: #111816; --ink: #e5ece9; --muted: #96a5a0; --accent: #5cc0a6; --crit: #ef7d74; } }
+:root { color-scheme: light dark; --bg: #fcfcfd; --ink: #14161c; --muted: #5c6270; --crit: #b3261e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0e1015; --ink: #eceef4; --muted: #9ba2b3; --crit: #ff8f85; } }
 * { box-sizing: border-box; }
-body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); color: var(--ink); font: 16px/1.5 "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; }
-main { width: 100%; max-width: 340px; display: grid; gap: 20px; justify-items: start; }
-h1 { margin: 0; font: 700 32px/1.15 "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif; letter-spacing: -0.01em; }
+body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: 24px 18px; background: var(--bg); color: var(--ink); font: 16px/1.5 "Instrument Sans", "Segoe UI", system-ui, sans-serif; }
+main { width: 100%; max-width: 340px; display: grid; gap: 18px; justify-items: start; }
+h1 { margin: 0; font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
 p { margin: 0; color: var(--muted); }
 .msg { color: var(--crit); font-weight: 500; }
-.google { display: block; border-radius: 6px; }
-.google:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.google { display: block; border-radius: 6px; margin-top: 4px; }
+.google:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .google img { display: block; height: 44px; width: auto; }
 </style>
 </head>
