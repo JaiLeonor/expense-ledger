@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "outputDirectory": "public",
+  "regions": ["hkg1"],
+  "installCommand": "npm ci --omit=dev",
+  "functions": {
+    "api/index.js": { "maxDuration": 15, "includeFiles": "app/**" }
+  },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index" }]
+}

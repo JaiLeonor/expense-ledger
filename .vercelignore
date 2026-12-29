@@ -1,0 +1,10 @@
+# Upload only what the site needs: api/, src/, app/, public/, package files and vercel.json.
+# The ledger's data and all secrets stay on this computer.
+/*
+!/api
+!/src
+!/app
+!/public
+!/package.json
+!/package-lock.json
+!/vercel.json
